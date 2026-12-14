@@ -15,6 +15,7 @@ def main() -> None:
     assert LINE.startswith("I'm at 3%")
     assert "4K" in LINE and "charger" in LINE
     assert LINE.endswith("like a stranger.")
+    assert LINE.count("charger") == 1 and "stalked your ex" in LINE
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(LINE)
